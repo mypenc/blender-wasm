@@ -1,0 +1,28 @@
+name: gpu-probe
+on:
+  push:
+    branches: ['probe/**']
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y mesa-vulkan-drivers libvulkan1 xvfb
+          npm install --no-save playwright@1.61.1
+          npx playwright install --with-deps chromium
+          xvfb-run -a node scripts/ci_probe_adapter.mjs
+      - name: Publish
+        run: |
+          cp probe.json /tmp/
+          git config user.name '${{ github.actor }}'
+          git config user.email '${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com'
+          git checkout --orphan tmp && git rm -rfq --cached .
+          cp /tmp/probe.json . && git add -f probe.json && git commit -qm probe
+          git push -f origin HEAD:ci-probe
