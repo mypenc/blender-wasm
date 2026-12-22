@@ -1,0 +1,62 @@
+[
+ {
+  "name": "native_vulkan_headed",
+  "result": {
+   "arch": "swiftshader",
+   "desc": "",
+   "tex2d": 8192,
+   "invocations": 256,
+   "ssbo": 10,
+   "dualsrc": false,
+   "f32filter": true
+  }
+ },
+ {
+  "name": "native_vulkan_nodefaults",
+  "result": {
+   "arch": "swiftshader",
+   "desc": "",
+   "tex2d": 8192,
+   "invocations": 256,
+   "ssbo": 10,
+   "dualsrc": false,
+   "f32filter": true
+  }
+ },
+ {
+  "name": "native_vulkan_headless",
+  "result": {
+   "arch": "swiftshader",
+   "desc": "",
+   "tex2d": 8192,
+   "invocations": 256,
+   "ssbo": 10,
+   "dualsrc": false,
+   "f32filter": true
+  }
+ },
+ {
+  "name": "native_vulkan_inproc",
+  "result": {
+   "arch": "swiftshader",
+   "desc": "",
+   "tex2d": 8192,
+   "invocations": 256,
+   "ssbo": 10,
+   "dualsrc": false,
+   "f32filter": true
+  }
+ },
+ {
+  "name": "google_chrome_stable",
+  "result": {
+   "arch": "swiftshader",
+   "desc": "",
+   "tex2d": 8192,
+   "invocations": 256,
+   "ssbo": 10,
+   "dualsrc": false,
+   "f32filter": true
+  }
+ }
+]
