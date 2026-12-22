@@ -1,0 +1,39 @@
+name: gpu-retest
+# Re-run the scenarios against a site that an earlier gpu-scenarios run built.
+on:
+  push:
+    branches: ['test/**']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/download-artifact@v4
+        with:
+          name: blender-web-fixed
+          path: dist
+          run-id: 50988168530
+          github-token: ${{ github.token }}
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y mesa-vulkan-drivers libvulkan1
+          npm install --no-save playwright@1.61.1
+          npx playwright install --with-deps chromium
+      - name: Scenarios
+        run: node scripts/gpu_scenarios_test.mjs dist results
+      - name: Publish results
+        if: always()
+        run: |
+          cp -r results /tmp/results
+          git config user.name '${{ github.actor }}'
+          git config user.email '${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com'
+          git checkout --orphan tmp && git rm -rfq --cached .
+          rm -rf run && cp -r /tmp/results run
+          git add -f run && git commit -qm "results of run ${{ github.run_id }}"
+          git push -f origin HEAD:ci-test-results

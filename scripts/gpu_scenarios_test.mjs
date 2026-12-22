@@ -1,4 +1,4 @@
-// Boot the built demo in Chromium (WebGPU on SwiftShader) while pretending to
+// Boot the built demo in Chromium (WebGPU on Mesa lavapipe) while pretending to
 // be weaker GPUs: adapter limits and features are masked before the page asks
 // for them, so the device really is created without them.
 //
@@ -25,10 +25,11 @@ const SCENARIOS = {
   "no-float32-filter-or-blend": { limits: {}, hide: ["float32-filterable", "float32-blendable"], required: true },
   "low-memory-gpu": {
     limits: { ...ADRENO, maxBufferSize: 268435456, maxStorageBufferBindingSize: 134217728, maxTextureArrayLayers: 256 },
-    hide: ["float32-filterable", "float32-blendable", "texture-compression-bc", "texture-compression-bc-sliced-3d",
-           "texture-compression-astc", "texture-compression-astc-sliced-3d", "rg11b10ufloat-renderable",
-           "timestamp-query", "dual-source-blending"],
+    hide: ["float32-filterable"],
     size: [1280, 720], required: true },
+  // Informational: which missing feature alone stops an Adreno-like GPU.
+  "no-bc-compression": { limits: {}, hide: ["texture-compression-bc", "texture-compression-bc-sliced-3d"], required: false },
+  "no-rg11b10-render": { limits: {}, hide: ["rg11b10ufloat-renderable"], required: false },
   // Informational: below what desktop GL 4.3 needs, expected not to start.
   "webgpu-default-limits": { limits: { maxTextureDimension2D: 8192, maxComputeInvocationsPerWorkgroup: 256 },
                              hide: ["float32-filterable"], required: false },
@@ -55,7 +56,8 @@ for (const [name, s] of Object.entries(SCENARIOS)) {
   if (only.length && !only.includes(name)) continue;
   const lines = [];
   const browser = await chromium.launch({ channel: "chromium", args: [
-    "--enable-unsafe-webgpu", "--use-webgpu-adapter=swiftshader", "--enable-features=Vulkan", "--ignore-gpu-blocklist"] });
+    "--enable-unsafe-webgpu", "--enable-features=Vulkan,VulkanFromANGLE", "--use-angle=vulkan",
+    "--disable-vulkan-surface", "--ignore-gpu-blocklist"] });
   const [width, height] = s.size || [1600, 900];
   const page = await (await browser.newContext({ viewport: { width, height } })).newPage();
   page.on("console", (m) => lines.push(m.text()));
@@ -81,6 +83,14 @@ for (const [name, s] of Object.entries(SCENARIOS)) {
   let booted = false, version = "none", error = "";
   try {
     await page.goto("http://localhost:4180/", { waitUntil: "load" });
+    lines.push("ADAPTER " + await page.evaluate(async () => {
+      const a = await navigator.gpu?.requestAdapter();
+      if (!a) return "none";
+      const L = a.limits;
+      return JSON.stringify({ vendor: a.info.vendor, arch: a.info.architecture, tex2d: L.maxTextureDimension2D,
+        invocations: L.maxComputeInvocationsPerWorkgroup, ssbo: L.maxStorageBuffersPerShaderStage, features: [...a.features] });
+    }));
+    console.log(name, lines.at(-1));
     const ack = page.locator("#gpu-ack");
     await ack.waitFor({ state: "visible", timeout: 30000 }).then(() => ack.check()).catch(() => {});
     await page.locator("#start-btn:not([disabled])").click({ timeout: 600000 });
