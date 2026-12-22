@@ -18,7 +18,7 @@ jobs:
         with:
           name: blender-web-fixed
           path: dist
-          run-id: 50988168530
+          run-id: 51001475884
           github-token: ${{ github.token }}
       - run: |
           sudo apt-get update
@@ -27,6 +27,14 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Scenarios
         run: node scripts/gpu_scenarios_test.mjs dist results
+      - name: N4500-like (2 cores, 4 GB, informational)
+        if: always()
+        continue-on-error: true
+        run: |
+          sudo swapoff -a
+          sudo systemd-run --scope -p MemoryMax=4G -p MemorySwapMax=0 --uid=$(id -u) \
+            --setenv=HOME=$HOME --setenv=PATH=$PATH taskset -c 0,1 \
+            node scripts/gpu_scenarios_test.mjs dist results/4gb-2core chromebook-n4500
       - name: Publish results
         if: always()
         run: |

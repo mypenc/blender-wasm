@@ -3,6 +3,7 @@
 // for them, so the device really is created without them.
 //
 //   node scripts/gpu_scenarios_test.mjs <dist> <outDir> [scenario...]
+import { readdirSync } from "node:fs";
 import { createServer } from "node:http";
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { extname, join, resolve } from "node:path";
@@ -21,6 +22,9 @@ const ADRENO = {
 };
 const SCENARIOS = {
   "desktop": { limits: {}, hide: [], required: true },
+  // Celeron N4500 Chromebook: screen size only. Its real GPU limits are unknown
+  // here; CI adds the 2-core / 4 GB constraint in a separate step.
+  "chromebook-n4500": { limits: {}, hide: [], size: [1366, 768], required: true },
   "chromebook-adreno6xx": { limits: ADRENO, hide: ["float32-filterable"], size: [1366, 768], required: true },
   "no-float32-filter-or-blend": { limits: {}, hide: ["float32-filterable", "float32-blendable"], required: true },
   "low-memory-gpu": {
@@ -55,7 +59,10 @@ const summary = [];
 for (const [name, s] of Object.entries(SCENARIOS)) {
   if (only.length && !only.includes(name)) continue;
   const lines = [];
-  const browser = await chromium.launch({ channel: "chromium", args: [
+  // Without this Chromium's Vulkan loader picks its bundled SwiftShader.
+  const icd = "/usr/share/vulkan/icd.d/" + readdirSync("/usr/share/vulkan/icd.d").find((f) => f.startsWith("lvp_icd"));
+  const env = { ...process.env, VK_ICD_FILENAMES: icd, VK_DRIVER_FILES: icd };
+  const browser = await chromium.launch({ channel: "chromium", env, args: [
     "--enable-unsafe-webgpu", "--enable-features=Vulkan,VulkanFromANGLE", "--use-angle=vulkan",
     "--disable-vulkan-surface", "--ignore-gpu-blocklist"] });
   const [width, height] = s.size || [1600, 900];

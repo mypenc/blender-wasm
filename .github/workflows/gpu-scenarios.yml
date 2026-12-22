@@ -73,7 +73,7 @@ jobs:
           sudo swapoff -a
           sudo systemd-run --scope -p MemoryMax=4G -p MemorySwapMax=0 --uid=$(id -u) \
             --setenv=HOME=$HOME --setenv=PATH=$PATH taskset -c 0,1 \
-            node scripts/gpu_scenarios_test.mjs demo/dist results/4gb-2core chromebook-adreno6xx
+            node scripts/gpu_scenarios_test.mjs demo/dist results/4gb-2core chromebook-n4500
       - name: Publish results
         if: always()
         run: |
