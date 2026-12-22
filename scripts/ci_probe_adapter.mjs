@@ -6,18 +6,21 @@ const dir = "/usr/share/vulkan/icd.d/";
 const icd = dir + readdirSync(dir).find((f) => f.startsWith("lvp_icd"));
 const env = { ...process.env, VK_ICD_FILENAMES: icd, VK_DRIVER_FILES: icd };
 const base = ["--no-sandbox", "--disable-gpu-sandbox", "--enable-unsafe-webgpu", "--enable-features=Vulkan", "--ignore-gpu-blocklist"];
+const vk = [...base, "--use-vulkan=native", "--use-angle=vulkan"];
 const sets = {
-  headless_nosandbox: [true, [...base, "--use-angle=vulkan", "--disable-vulkan-surface"]],
-  headed_angle_vulkan: [false, [...base, "--use-angle=vulkan", "--use-gl=angle"]],
-  headed_plain: [false, base],
-  headed_webgpu_compat: [false, [...base, "--use-webgpu-adapter=default", "--enable-dawn-features=allow_unsafe_apis", "--disable-software-rasterizer"]],
+  native_vulkan_headed: [false, vk, "chromium"],
+  native_vulkan_nodefaults: [false, vk, "chromium", true],
+  native_vulkan_headless: [true, [...vk, "--disable-vulkan-surface"], "chromium", true],
+  native_vulkan_inproc: [false, [...vk, "--in-process-gpu", "--enable-features=Vulkan,VulkanFromANGLE,DefaultANGLEVulkan"], "chromium", true],
+  google_chrome_stable: [false, vk, "chrome", true],
 };
 const server = createServer((q, r) => r.end("<p>probe")).listen(4190);
 const out = [];
-for (const [name, [headless, args]] of Object.entries(sets)) {
+for (const [name, [headless, args, channel, strip]] of Object.entries(sets)) {
   let result;
   try {
-    const b = await chromium.launch({ channel: "chromium", headless, env, args });
+    const b = await chromium.launch({ channel, headless, env, args,
+      ignoreDefaultArgs: strip ? ["--enable-unsafe-swiftshader", "--use-angle=swiftshader-webgl", "--use-gl=swiftshader"] : [] });
     const p = await b.newPage();
     await p.goto("http://localhost:4190/");
     result = await p.evaluate(async () => {
