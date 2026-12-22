@@ -1,0 +1,93 @@
+name: gpu-scenarios
+# Builds the GL (wink) Blender twice — without and with the float16 fallback —
+# and boots it under emulated weak GPUs. Logs and screenshots are pushed to the
+# ci-results branch and uploaded as an artifact.
+on:
+  push:
+    branches: ['fix/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    env:
+      EM_COMPILER_WRAPPER: ccache
+      CCACHE_MAXSIZE: 6G
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jlumbroso/free-disk-space@v1.3.1
+        with: { tool-cache: true, swap-storage: false }
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends build-essential cmake ninja-build python3 python3-venv \
+            pkg-config git git-lfs wget curl zstd rsync patch autoconf automake libtool bison flex gettext unzip \
+            ca-certificates libssl-dev ccache
+          sudo fallocate -l 16G /swap2 && sudo chmod 600 /swap2 && sudo mkswap /swap2 && sudo swapon /swap2 || true
+          mkdir -p results
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/ccache
+          key: ccache-${{ github.run_id }}
+          restore-keys: ccache-
+      - name: Build without the fix
+        run: |
+          set -o pipefail
+          ulimit -s unlimited || true
+          mv scripts/patches/mesa-wink-unorm16-float16.patch /tmp/f16.patch
+          make toolchain 2>&1 | tee results/build-deps.log
+          make configure-blender-gl 2>&1 | tee -a results/build-deps.log
+          ninja -C build-blender-gl blender > results/build-blender.log 2>&1 || true
+          test -f build-blender-gl/source/creator/CMakeFiles/blender.dir/creator.cc.o
+          bash scripts/link_blender_release.sh 2>&1 | tee results/link.log
+          (cd demo && (npm ci || npm install) && npm run build && cp -r dist /tmp/dist-before)
+          npm install --no-save playwright@1.61.1
+          npx playwright install --with-deps chromium
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: ~/.cache/ccache
+          key: ccache-${{ github.run_id }}
+      - name: Reproduce the report (expected to fail)
+        continue-on-error: true
+        run: node scripts/gpu_scenarios_test.mjs /tmp/dist-before results/before chromebook-adreno6xx
+      - name: Rebuild with the fix
+        run: |
+          set -o pipefail
+          ulimit -s unlimited || true
+          mv /tmp/f16.patch scripts/patches/mesa-wink-unorm16-float16.patch
+          bash scripts/build_wink.sh 2>&1 | tee results/build-wink-fixed.log
+          bash scripts/link_blender_release.sh 2>&1 | tee results/link-fixed.log
+          (cd demo && npm run build)
+      - name: Scenarios with the fix
+        run: node scripts/gpu_scenarios_test.mjs demo/dist results/after
+      - name: Chromebook with 4 GB RAM and 2 cores (informational)
+        continue-on-error: true
+        run: |
+          sudo swapoff -a
+          sudo systemd-run --scope -p MemoryMax=4G -p MemorySwapMax=0 --uid=$(id -u) \
+            --setenv=HOME=$HOME --setenv=PATH=$PATH taskset -c 0,1 \
+            node scripts/gpu_scenarios_test.mjs demo/dist results/4gb-2core chromebook-adreno6xx
+      - name: Publish results
+        if: always()
+        run: |
+          for f in results/*.log; do [ -f "$f" ] && tail -n 400 "$f" > t && mv t "$f"; done
+          cp -r results /tmp/results
+          git config user.name '${{ github.actor }}'
+          git config user.email '${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com'
+          git checkout --orphan ci-results-tmp && git rm -rfq --cached .
+          rm -rf run && cp -r /tmp/results run
+          git add -f run && git commit -qm "results of run ${{ github.run_id }}"
+          git push -f origin HEAD:ci-results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: results, path: results }
+      - name: Upload the fixed site
+        uses: actions/upload-artifact@v4
+        with: { name: blender-web-fixed, path: demo/dist }

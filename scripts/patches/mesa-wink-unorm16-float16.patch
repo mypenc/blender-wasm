@@ -1,0 +1,69 @@
+diff --git a/src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c b/src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c
+index e9dff17..50dc039 100644
+--- a/src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c
++++ b/src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c
+@@ -18453,19 +18453,37 @@ static enum pipe_format gex_wgpu_stored_format(enum pipe_format format);
+  * the screen is made (GEX_WGPU_NO_TIER1=1 keeps the widening). */
+ static bool gex_wgpu_native_unorm16;
+ 
++/* Set when the device cannot filter or blend float32 (Adreno, Mali and other
++ * mobile GPUs, including many Chromebooks). The 16-bit normalized set is then
++ * backed by float16, which every WebGPU device filters, blends and renders.
++ * That loses precision (about 11 bits near 1.0 instead of 16), but refusing
++ * the formats withholds ARB_ES3_compatibility and with it GL 4.3, and an
++ * application that needs 4.3 (Blender) then cannot start at all.
++ * Process-wide, like gex_wgpu_native_unorm16. */
++static bool gex_wgpu_unorm16_as_float16;
++
+ static enum pipe_format
+ gex_wgpu_format_backing(enum pipe_format format)
+ {
+    switch (format) {
+    case PIPE_FORMAT_R16_UNORM:
+    case PIPE_FORMAT_R16_SNORM:
+-      return gex_wgpu_native_unorm16 ? PIPE_FORMAT_NONE : PIPE_FORMAT_R32_FLOAT;
++      if (gex_wgpu_native_unorm16)
++         return PIPE_FORMAT_NONE;
++      return gex_wgpu_unorm16_as_float16 ? PIPE_FORMAT_R16_FLOAT
++                                         : PIPE_FORMAT_R32_FLOAT;
+    case PIPE_FORMAT_R16G16_UNORM:
+    case PIPE_FORMAT_R16G16_SNORM:
+-      return gex_wgpu_native_unorm16 ? PIPE_FORMAT_NONE : PIPE_FORMAT_R32G32_FLOAT;
++      if (gex_wgpu_native_unorm16)
++         return PIPE_FORMAT_NONE;
++      return gex_wgpu_unorm16_as_float16 ? PIPE_FORMAT_R16G16_FLOAT
++                                         : PIPE_FORMAT_R32G32_FLOAT;
+    case PIPE_FORMAT_R16G16B16A16_UNORM:
+    case PIPE_FORMAT_R16G16B16A16_SNORM:
+-      return gex_wgpu_native_unorm16 ? PIPE_FORMAT_NONE : PIPE_FORMAT_R32G32B32A32_FLOAT;
++      if (gex_wgpu_native_unorm16)
++         return PIPE_FORMAT_NONE;
++      return gex_wgpu_unorm16_as_float16 ? PIPE_FORMAT_R16G16B16A16_FLOAT
++                                         : PIPE_FORMAT_R32G32B32A32_FLOAT;
+    case PIPE_FORMAT_R16_FLOAT:
+       return gex_wgpu_promote_storage() ? PIPE_FORMAT_R32_FLOAT
+                                         : PIPE_FORMAT_NONE;
+@@ -18955,9 +18973,8 @@ gex_wgpu_color_renderable(struct pipe_screen *screen, enum pipe_format format)
+    case PIPE_FORMAT_R16G16_SNORM:
+    case PIPE_FORMAT_R16G16B16A16_UNORM:
+    case PIPE_FORMAT_R16G16B16A16_SNORM:
+-      return gex_wgpu_native_unorm16 ||
+-             (gex_screen(screen)->float32_filterable &&
+-              gex_screen(screen)->float32_blendable);
++      /* Native, float32-backed or float16-backed: renderable every way. */
++      return true;
+    default:
+       return false;
+    }
+@@ -51343,6 +51360,11 @@ gex_wgpu_screen_create(WGPUDevice device)
+       wgpuDeviceHasFeature(device, WGPUFeatureName_Float32Filterable);
+    screen->float32_blendable =
+       wgpuDeviceHasFeature(device, WGPUFeatureName_Float32Blendable);
++   gex_wgpu_unorm16_as_float16 =
++      !(screen->float32_filterable && screen->float32_blendable);
++   if (gex_wgpu_unorm16_as_float16)
++      fprintf(stderr, "gex-wgpu: no filterable+blendable float32; "
++                      "16-bit normalized formats use float16\n");
+    screen->dual_source_blending =
+       wgpuDeviceHasFeature(device, WGPUFeatureName_DualSourceBlending);
+ #ifndef __EMSCRIPTEN__

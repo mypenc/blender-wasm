@@ -23,6 +23,8 @@ WINK_REPO=https://github.com/MercuryWorkshop/mesa-wink
 WINK_REF=4be662262bdd1afb2404ee279801067da36ad7da
 WINK_SRC="${WINK_SRC:-$SRC/mesa-wink}"
 PATCH="$ROOT/scripts/patches/mesa-wink-blender.patch"
+# GL 4.3 on GPUs without float32 filtering (applies on top of $PATCH).
+F16_PATCH="$ROOT/scripts/patches/mesa-wink-unorm16-float16.patch"
 
 if [ ! -d "$WINK_SRC/.git" ]; then
   log "cloning mesa-wink @ $WINK_REF"
@@ -30,13 +32,19 @@ if [ ! -d "$WINK_SRC/.git" ]; then
   git -C "$WINK_SRC" fetch -q --depth 1 "$WINK_REPO" "$WINK_REF"
   git -C "$WINK_SRC" checkout -q --detach FETCH_HEAD
 fi
-if git -C "$WINK_SRC" apply --check "$PATCH" 2>/dev/null; then
+if [ -f "$F16_PATCH" ] && git -C "$WINK_SRC" apply --reverse --check "$F16_PATCH" 2>/dev/null; then
+  log "patches already applied"
+elif git -C "$WINK_SRC" apply --check "$PATCH" 2>/dev/null; then
   log "applying $(basename "$PATCH")"
   git -C "$WINK_SRC" apply "$PATCH"
 elif git -C "$WINK_SRC" apply --reverse --check "$PATCH" 2>/dev/null; then
   log "$(basename "$PATCH") already applied"
 else
   log "ERROR: $(basename "$PATCH") does not apply to $WINK_SRC"; exit 1
+fi
+if [ -f "$F16_PATCH" ] && ! git -C "$WINK_SRC" apply --reverse --check "$F16_PATCH" 2>/dev/null; then
+  log "applying $(basename "$F16_PATCH")"
+  git -C "$WINK_SRC" apply "$F16_PATCH"
 fi
 
 WINK_ALLOW_ANY_EMSDK=1 bash "$WINK_SRC/wink/build.sh" --variant=mt --emsdk="$EMSDK" \
