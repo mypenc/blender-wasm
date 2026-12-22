@@ -30,6 +30,10 @@ if [ ! -x "$VENV/bin/cython" ]; then
   "$NATIVE_PY" -m venv "$VENV"
   "$VENV/bin/pip" install -q "cython==3.1.4" "ninja" "packaging"
 fi
+# emcc is itself a Python script. Pin it to the system interpreter: with the
+# venv first on PATH it would run under our native build-python, which has no
+# _ctypes when libffi headers are missing ("Unknown compiler(s): emcc").
+export EMSDK_PYTHON="${EMSDK_PYTHON:-$(command -v python3)}"
 export PATH="$VENV/bin:$PATH"
 
 PYLIB="$SYSROOT/lib/python3.13"
