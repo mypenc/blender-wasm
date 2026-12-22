@@ -1,0 +1,47 @@
+>> staging assets -> /home/runner/work/blender-wasm/blender-wasm/demo/.stage
+OCIO trimmed
+>> brush asset source: /home/runner/work/blender-wasm/blender-wasm/demo/brush-assets
+>> staged essentials brushes (9 blends)
+>> assets.tar.zst (zstd --ultra -21 -T0)
+/home/runner/work/blender-wasm/blender-wasm/demo/public/assets.tar : 51.85%   (  67.5 MiB =>   35.0 MiB, /home/runner/work/blender-wasm/blender-wasm/demo/public/assets.tar.zst) 
+>> relinking blender → /home/runner/work/blender-wasm/blender-wasm/demo/public/blender.js (release, no preload)
+clang++: warning: argument unused during compilation: '-no-pie' [-Wunused-command-line-argument]
+In file included from /home/runner/work/blender-wasm/blender-wasm/demo/localdir_backend.cpp:24:
+In file included from /home/runner/work/blender-wasm/blender-wasm/emsdk/upstream/emscripten/system/lib/wasmfs/backend.h:10:
+/home/runner/work/blender-wasm/blender-wasm/emsdk/upstream/emscripten/system/lib/wasmfs/file.h:244:53: warning: unused parameter 'file' [-Wunused-parameter]
+  244 |   virtual std::string getName(std::shared_ptr<File> file) {
+      |                                                     ^
+In file included from /home/runner/work/blender-wasm/blender-wasm/demo/localdir_backend.cpp:26:
+/home/runner/work/blender-wasm/blender-wasm/emsdk/upstream/emscripten/system/lib/wasmfs/proxied_async_js_impl_backend.h:116:21: warning: unused parameter 'size' [-Wunused-parameter]
+  116 |   int setSize(off_t size) override {
+      |                     ^
+2 warnings generated.
+clang++: warning: argument unused during compilation: '-no-pie' [-Wunused-command-line-argument]
+/home/runner/work/blender-wasm/blender-wasm/demo/provider_backend.cpp:30:9: warning: #pragma once in main file [-Wpragma-once-outside-header]
+   30 | #pragma once
+      |         ^
+In file included from /home/runner/work/blender-wasm/blender-wasm/demo/provider_backend.cpp:47:
+In file included from /home/runner/work/blender-wasm/blender-wasm/emsdk/upstream/emscripten/system/lib/wasmfs/backend.h:10:
+/home/runner/work/blender-wasm/blender-wasm/emsdk/upstream/emscripten/system/lib/wasmfs/file.h:244:53: warning: unused parameter 'file' [-Wunused-parameter]
+  244 |   virtual std::string getName(std::shared_ptr<File> file) {
+      |                                                     ^
+/home/runner/work/blender-wasm/blender-wasm/demo/provider_backend.cpp:287:47: warning: unused parameter 'mode' [-Wunused-parameter]
+  287 |   std::shared_ptr<DataFile> createFile(mode_t mode) override {
+      |                                               ^
+3 warnings generated.
+em++: warning: -pthread + ALLOW_MEMORY_GROWTH may run non-wasm code slowly, see https://github.com/WebAssembly/design/issues/1271 [-Wpthreads-mem-growth]
+em++: warning: ignoring unsupported linker flag: `--version-script=/home/runner/work/blender-wasm/blender-wasm/blender/source/creator/symbols_unix.map` [-Wlinkflags]
+>> blender.wasm.zst (zstd --ultra -21 -T0)
+/home/runner/work/blender-wasm/blender-wasm/demo/public/blender.wasm : 16.01%   (   161 MiB =>   25.7 MiB, /home/runner/work/blender-wasm/blender-wasm/demo/public/blender.wasm.zst) 
+manifest: {'blender.wasm.zst': 168644489, 'assets.tar.zst': 70830080, 'wgsl-cache-gl.bin.zst': 3847867}
+total 63808
+drwxr-xr-x 2 runner runner     4096 Dec 22 07:57 .
+drwxr-xr-x 6 runner runner     4096 Dec 22 07:55 ..
+-rw-r--r-- 1 runner runner 36726236 Dec 22 07:55 assets.tar.zst
+-rw-r--r-- 1 runner runner   748730 Dec 22 07:34 blender-browser-card-354898ad.png
+-rw-r--r-- 1 runner runner   453252 Dec 22 07:56 blender.js
+-rwxr-xr-x 1 runner runner 26992827 Dec 22 07:55 blender.wasm.zst
+-rw-r--r-- 1 runner runner     3812 Dec 22 07:34 favicon.svg
+-rw-r--r-- 1 runner runner       93 Dec 22 07:57 manifest.json
+-rw-r--r-- 1 runner runner   391584 Dec 22 07:57 wgsl-cache-gl.bin.zst
+>> done

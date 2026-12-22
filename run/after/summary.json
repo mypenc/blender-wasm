@@ -1,0 +1,79 @@
+[
+  {
+    "scenario": "desktop",
+    "ok": false,
+    "required": true,
+    "gl": "3.2",
+    "booted": false,
+    "quit": true,
+    "glslError": true,
+    "gpuErrors": 0,
+    "error": ""
+  },
+  {
+    "scenario": "chromebook-adreno6xx",
+    "ok": false,
+    "required": true,
+    "gl": "3.2",
+    "booted": false,
+    "quit": true,
+    "glslError": true,
+    "gpuErrors": 0,
+    "error": ""
+  },
+  {
+    "scenario": "no-float32-filter-or-blend",
+    "ok": false,
+    "required": true,
+    "gl": "3.2",
+    "booted": false,
+    "quit": true,
+    "glslError": true,
+    "gpuErrors": 0,
+    "error": ""
+  },
+  {
+    "scenario": "low-memory-gpu",
+    "ok": false,
+    "required": true,
+    "gl": "3.2",
+    "booted": false,
+    "quit": true,
+    "glslError": true,
+    "gpuErrors": 0,
+    "error": ""
+  },
+  {
+    "scenario": "no-bc-compression",
+    "ok": false,
+    "required": false,
+    "gl": "3.2",
+    "booted": false,
+    "quit": true,
+    "glslError": true,
+    "gpuErrors": 0,
+    "error": ""
+  },
+  {
+    "scenario": "no-rg11b10-render",
+    "ok": false,
+    "required": false,
+    "gl": "0.0",
+    "booted": false,
+    "quit": true,
+    "glslError": false,
+    "gpuErrors": 0,
+    "error": ""
+  },
+  {
+    "scenario": "webgpu-default-limits",
+    "ok": false,
+    "required": false,
+    "gl": "3.2",
+    "booted": false,
+    "quit": true,
+    "glslError": true,
+    "gpuErrors": 0,
+    "error": ""
+  }
+]

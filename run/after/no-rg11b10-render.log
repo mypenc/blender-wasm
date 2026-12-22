@@ -1,0 +1,28 @@
+Ignoring Event: localhost
+WEBGPU_ADAPTER google | swiftshader
+ADAPTER {"vendor":"google","arch":"swiftshader","tex2d":8192,"invocations":256,"ssbo":10,"features":["depth32float-stencil8","bgra8unorm-storage","texture-compression-bc","core-features-and-limits","chromium-experimental-timestamp-query-inside-passes","float32-filterable","indirect-first-instance","texture-compression-astc-sliced-3d","float32-blendable","texture-compression-astc","texture-compression-etc2","depth-clip-control","texture-compression-bc-sliced-3d","timestamp-query","clip-distances","texture-component-swizzle","subgroups"]}
+assets indexed zero-copy: 67 MB · wasm 160 MB
+WebGPU is using a SOFTWARE renderer — Blender will be extremely slow.
+loading Blender…
+Failed to load resource: the server responded with a status of 404 (Not Found)
+wink wgsl cache: seed 394
+[err] warning: unsupported syscall: __syscall_prlimit64
+[err] warning: unsupported syscall: __syscall_prlimit64
+[err] wink: adapter limits below what the driver can use: maxUniformBuffersPerShaderStage 12, maxInterStageShaderVariables 28, maxVertexAttributes 16, maxStorageBuffersPerShaderStage 10, maxStorageBuffersInVertexStage 10, maxStorageBuffersInFragmentStage 10, maxStorageTexturesPerShaderStage 4, maxStorageTexturesInVertexStage 4, maxStorageTexturesInFragmentStage 4, maxDynamicUniformBuffersPerPipelineLayout 8, maxDynamicStorageBuffersPerPipelineLayout 4, maxSampledTexturesPerShaderStage 16, maxComputeInvocationsPerWorkgroup 256, maxComputeWorkgroupSizeX 256, maxComputeWorkgroupSizeY 256, maxTextureDimension1D 8192, maxTextureDimension2D 8192, maxTextureArrayLayers 256
+[err] gex-wgpu: device limits uniform/stage 12 storage/vertex 10 storage/stage 10 tex2d 8192 tex3d 2048 layers 256
+[err] gex-wgpu: compute limits invocations/workgroup 256 workgroup 256x256x64 grid 65535x65535x65535 storage/fragment not reported, using 10
+[err] gex-wgpu: optional features bc=1 astc=1 etc2=1 depth32s8=1 depthclip=1 rg11b10=0 f32filter=1 f32blend=1 dualsrc=0 timestamp=1
+[err] gex-wgpu: render target refused b10g10r10a2_uint target=2 samples=0/0 bind=0xa allowed=0x180088 (unmapped format not renderable bad binds)
+[err] gex-wgpu: render target refused a8b8g8r8_srgb target=2 samples=0/0 bind=0xa allowed=0x180088 (unmapped format not renderable bad binds)
+[err] gex-wgpu: render target refused r11g11b10_float target=2 samples=0/0 bind=0xa allowed=0x180088 (not renderable bad binds)
+[err] gex-wgpu: render target refused r8_snorm target=2 samples=0/0 bind=0xa allowed=0x180088 (not renderable bad binds)
+[err] gex-wgpu: render target refused r8g8_snorm target=2 samples=0/0 bind=0xa allowed=0x180088 (not renderable bad binds)
+[err] gex-wgpu: render target refused r8g8b8a8_snorm target=2 samples=0/0 bind=0xa allowed=0x180088 (not renderable bad binds)
+[err] gex-wgpu: render target refused y8_u8v8_420_unorm target=2 samples=0/0 bind=0xa allowed=0x180088 (unmapped format not renderable bad binds)
+[err] gex-wgpu: render target refused y8u8y8v8_422_unorm target=2 samples=0/0 bind=0xa allowed=0x180088 (unmapped format not renderable bad binds)
+[err] GHOST_ContextWink: wink ready (GL core 0.0, compat 2.1, ES 2.0)
+[err] GHOST_ContextWink: root context creation failed: out of memory
+[err] GHOST_SystemWeb: could not create a drawing context for the canvas
+
+Blender quit
+[err] program exited (with status: 1), but keepRuntimeAlive() is set (counter=0) due to an async operation, so halting execution but not exiting the runtime or preventing further async execution (you can use emscripten_force_exit, if you want to force a true shutdown)

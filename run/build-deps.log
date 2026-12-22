@@ -1,0 +1,400 @@
+       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35844:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35844 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35957:10: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 35957 |          GEX_LINE_DECLINE("the slot table could not be allocated");
+       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35844:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35844 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35981:10: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 35981 |          GEX_LINE_DECLINE("the slot table could not be uploaded");
+       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35844:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35844 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35989:7: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 35989 |       GEX_LINE_DECLINE("the vertex shader samples a texture");
+       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35844:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35844 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35994:7: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 35994 |       GEX_LINE_DECLINE("the vertex shader has no compute variant");
+       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35844:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35844 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35999:7: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 35999 |       GEX_LINE_DECLINE("the capture buffer could not be allocated");
+       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35844:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35844 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:36016:10: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 36016 |          GEX_LINE_DECLINE("a vertex buffer the capture reads is unbound");
+       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35844:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35844 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:36052:7: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 36052 |       GEX_LINE_DECLINE("the capture pass did not run");
+       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35844:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35844 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:36080:7: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 36080 |       GEX_LINE_DECLINE("empty viewport");
+       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35844:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35844 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:36161:7: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 36161 |       GEX_LINE_DECLINE("the corner buffer could not be uploaded");
+       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35844:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35844 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:36183:7: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 36183 |       GEX_LINE_DECLINE("the stipple prefix pass did not run");
+       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35844:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35844 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+21 warnings generated.
+[979/1003] Compiling C object src/gallium/drivers/gex_wgpu/libgex_wgpu.a.p/.._.._.._microsoft_compiler_dxil_nir_lower_int_cubemaps.c.o
+[980/1003] Compiling C object src/gallium/targets/wink-wasm/libwink_api.a.p/wink.c.o
+[981/1003] Linking static target src/c11/impl/libmesa_util_c11.a
+[982/1003] Linking static target src/util/blake3/libblake3.a
+[983/1003] Compiling C object src/gallium/targets/wink-wasm/libwink_api.a.p/wink_driconf.c.o
+[984/1003] Compiling C object src/gallium/targets/wink-wasm/libwink_api.a.p/wink_emscripten_compat.c.o
+[985/1003] Linking static target src/util/libmesa_util_simd.a
+[986/1003] Linking static target src/util/libmesa_util.a
+[987/1003] Linking static target src/util/libxmlconfig.a
+[988/1003] Linking static target src/compiler/libcompiler.a
+[989/1003] Linking static target src/compiler/spirv/libvtn.a
+[990/1003] Linking static target src/compiler/nir/libnir.a
+[991/1003] Linking static target src/compiler/glsl/glcpp/libglcpp.a
+[992/1003] Linking static target src/compiler/glsl/libglsl.a
+[993/1003] Linking static target src/vulkan/util/libvulkan_util.a
+[994/1003] Linking static target src/wink/compiler/libwink_compiler.a
+[995/1003] Linking static target src/mesa/glapi/shared-glapi/libglapi.a
+[996/1003] Linking static target src/wink/vulkan/libwvk.a
+[997/1003] Linking static target src/gallium/auxiliary/libgallium.a
+[998/1003] Linking static target src/mesa/libmesa.a
+[999/1003] Linking static target src/gallium/targets/wink-wasm/libwink_api.a
+[1000/1003] Linking static target src/gallium/drivers/gex_wgpu/libgex_wgpu.a
+[1001/1003] Compiling C++ object src/gallium/targets/wink-wasm/libwink_webgpu.a.p/00e560d22b9fa7abe8a2002f8ef521dd1008719e_v20250822.104650-p3c1c480ea485_emdawnwebgpu_pkg_webgpu_src_webgpu.cpp.o
+[1002/1003] Linking static target src/gallium/targets/wink-wasm/libwink_webgpu.a
+[1003/1003] Linking target src/gallium/targets/wink-wasm/wink.o
+em++: warning: PTHREAD_POOL_SIZE is only valid when generating JavaScript output [-Wunused-command-line-argument]
+warning: C11 threads defined by Mesa (libc has these names too): call_once cnd_broadcast cnd_destroy cnd_init cnd_signal cnd_timedwait cnd_wait mtx_destroy mtx_init mtx_lock mtx_timedlock mtx_trylock mtx_unlock thrd_create thrd_current thrd_detach thrd_equal thrd_exit thrd_join thrd_sleep thrd_yield tss_create tss_delete tss_get tss_set
+note: JS exception/setjmp shims referenced (JS-mode EH build): emscripten_longjmp invoke_i invoke_ii invoke_iii invoke_iiii invoke_iiiii invoke_iiiiii invoke_iiiiiii invoke_iiiiiiii invoke_jii invoke_vi invoke_vii invoke_viii invoke_viiii invoke_viiiii
+symbols ok: 15884 defined, 2676 undefined, 2480 external
+[package/mt] packaged /home/runner/work/blender-wasm/blender-wasm/deps/src/mesa-wink/build/wink/out/mt
+[wink] done: /home/runner/work/blender-wasm/blender-wasm/deps/src/mesa-wink/build/wink/out
+>> [build_wink] installed wink into /home/runner/work/blender-wasm/blender-wasm/wasm-sysroot/wink
+bash scripts/build_shader_tool_native.sh
+>> built native shader_tool → /home/runner/work/blender-wasm/blender-wasm/wasm-sysroot/bin/shader_tool
+export PATH="/home/runner/work/blender-wasm/blender-wasm/emsdk/upstream/emscripten:$PATH"; "/home/runner/work/blender-wasm/blender-wasm/emsdk/upstream/emscripten/emcmake" cmake -S blender -B build-blender-gl -G Ninja \
+	-DCMAKE_BUILD_TYPE=Release \
+	-DCMAKE_PREFIX_PATH="/home/runner/work/blender-wasm/blender-wasm/wasm-sysroot" -DCMAKE_FIND_ROOT_PATH="/home/runner/work/blender-wasm/blender-wasm/wasm-sysroot" \
+	-DCMAKE_C_FLAGS="-pthread -fexceptions -pthread -fexceptions -include /home/runner/work/blender-wasm/blender-wasm/cmake/wasm_compat.h" \
+	-DCMAKE_CXX_FLAGS="-pthread -fexceptions -pthread -fexceptions -include /home/runner/work/blender-wasm/blender-wasm/cmake/wasm_compat.h" \
+	-C /home/runner/work/blender-wasm/blender-wasm/cmake/blender-wasm-gl-cache.cmake
+emcmake: cmake -S blender -B build-blender-gl -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=/home/runner/work/blender-wasm/blender-wasm/wasm-sysroot -DCMAKE_FIND_ROOT_PATH=/home/runner/work/blender-wasm/blender-wasm/wasm-sysroot '-DCMAKE_C_FLAGS=-pthread -fexceptions -pthread -fexceptions -include /home/runner/work/blender-wasm/blender-wasm/cmake/wasm_compat.h' '-DCMAKE_CXX_FLAGS=-pthread -fexceptions -pthread -fexceptions -include /home/runner/work/blender-wasm/blender-wasm/cmake/wasm_compat.h' -C /home/runner/work/blender-wasm/blender-wasm/cmake/blender-wasm-gl-cache.cmake -DCMAKE_TOOLCHAIN_FILE=/home/runner/work/blender-wasm/blender-wasm/emsdk/upstream/emscripten/cmake/Modules/Platform/Emscripten.cmake -DCMAKE_CROSSCOMPILING_EMULATOR=/home/runner/work/blender-wasm/blender-wasm/emsdk/node/24.19.0_64bit/bin/node in directory /home/runner/work/blender-wasm/blender-wasm
+loading initial cache file /home/runner/work/blender-wasm/blender-wasm/cmake/blender-wasm-gl-cache.cmake
+-- Looking for malloc_stats
+-- Looking for malloc_stats - found
+-- Looking for include file execinfo.h
+-- Looking for include file execinfo.h - not found
+-- WITH_AUDASPACE is disabled, setting WITH_RUBBERBAND=OFF
+-- WITH_FFTW3 is disabled, setting WITH_MOD_OCEANSIM=OFF
+-- Found Git: /usr/bin/git (found version "2.56.1")
+-- Found JPEG: /home/runner/work/blender-wasm/blender-wasm/wasm-sysroot/lib/libjpeg.a (found version "62")
+-- Found ZLIB: /home/runner/work/blender-wasm/blender-wasm/wasm-sysroot/lib/libz.a (found version "1.3.1")
+-- Found PNG: /home/runner/work/blender-wasm/blender-wasm/wasm-sysroot/lib/libpng.a (found version "1.6.58")
+-- Found Zstd: /home/runner/work/blender-wasm/blender-wasm/wasm-sysroot/lib/libzstd.a
+-- Found Epoxy: /home/runner/work/blender-wasm/blender-wasm/wasm-sysroot/lib/libepoxy.a
+-- Found Freetype: /home/runner/work/blender-wasm/blender-wasm/wasm-sysroot/lib/libfreetype.a (found version "2.13.3")
+-- Looking for FT_CONFIG_OPTION_USE_BROTLI
+-- Looking for FT_CONFIG_OPTION_USE_BROTLI - found
+-- Found PythonLibsUnix: /home/runner/work/blender-wasm/blender-wasm/blender/../wasm-sysroot/lib/libpython3.13.a
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Found PugiXML: /home/runner/work/blender-wasm/blender-wasm/wasm-sysroot/lib/libpugixml.a
+-- WebP not found, disabling WITH_IMAGE_WEBP
+-- Found TIFF: /home/runner/work/blender-wasm/blender-wasm/wasm-sysroot/lib/cmake/tiff (found version "4.7.1")
+-- Found expat: /home/runner/work/blender-wasm/blender-wasm/wasm-sysroot/include (found suitable version "2.7.5", minimum required is "2.7.5")
+-- Found pystring: /home/runner/work/blender-wasm/blender-wasm/wasm-sysroot/include/pystring
+-- Found yaml-cpp: /home/runner/work/blender-wasm/blender-wasm/wasm-sysroot/lib/libyaml-cpp.a (found suitable version "0.8.0", minimum required is "0.8.0")
+-- Found minizip-ng: /home/runner/work/blender-wasm/blender-wasm/wasm-sysroot/lib/libminizip-ng.a (found suitable version "4.0.10", minimum required is "4.0.10")
+-- Found OpenColorIO: /home/runner/work/blender-wasm/blender-wasm/wasm-sysroot/lib/cmake/OpenColorIO/OpenColorIOConfig.cmake (found version "2.5.0")
+-- Found OpenColorIO: /home/runner/work/blender-wasm/blender-wasm/wasm-sysroot/lib/cmake/OpenColorIO/OpenColorIOConfig.cmake (found suitable version "2.5.0", minimum required is "2.0.0")
+-- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1")
+-- Checking for module 'libpipewire-0.3>=1.1.0'
+--   Package 'libpipewire-0.3', required by 'virtual:world', not found
+-- PipeWire not found, disabling WITH_PIPEWIRE
+-- The "mold" binary could not be found, using system linker.
+-- The "ld.lld" binary could not be found, using system linker.
+-- Performing Test ATOMIC_OPS_WITH_LIBATOMIC
+-- Performing Test ATOMIC_OPS_WITH_LIBATOMIC - Failed
+-- Using NINJA_POOL_JOBS:
+--   NINJA_MAX_NUM_PARALLEL_LINK_JOBS: max concurrent linking jobs (computed): 1
+--   NINJA_MAX_NUM_PARALLEL_COMPILE_HEAVY_JOBS: max concurrent heavy compile jobs (computed): 3
+--   NINJA_MAX_NUM_PARALLEL_COMPILE_JOBS: max concurrent regular compile jobs (computed): 3
+-- Performing Test C_WARN_ALL
+-- Performing Test C_WARN_ALL - Success
+-- Performing Test C_WARN_ERROR_IMPLICIT_FUNCTION_DECLARATION
+-- Performing Test C_WARN_ERROR_IMPLICIT_FUNCTION_DECLARATION - Success
+-- Performing Test C_WARN_ERROR_RETURN_TYPE
+-- Performing Test C_WARN_ERROR_RETURN_TYPE - Success
+-- Performing Test C_WARN_NO_AUTOLOGICAL_COMPARE
+-- Performing Test C_WARN_NO_AUTOLOGICAL_COMPARE - Success
+-- Performing Test C_WARN_NO_UNKNOWN_PRAGMAS
+-- Performing Test C_WARN_NO_UNKNOWN_PRAGMAS - Success
+-- Performing Test C_WARN_NO_CHAR_SUBSCRIPTS
+-- Performing Test C_WARN_NO_CHAR_SUBSCRIPTS - Success
+-- Performing Test C_WARN_STRICT_PROTOTYPES
+-- Performing Test C_WARN_STRICT_PROTOTYPES - Success
+-- Performing Test C_WARN_MISSING_PROTOTYPES
+-- Performing Test C_WARN_MISSING_PROTOTYPES - Success
+-- Performing Test C_WARN_UNUSED_PARAMETER
+-- Performing Test C_WARN_UNUSED_PARAMETER - Success
+-- Performing Test C_WARN_UNDEF
+-- Performing Test C_WARN_UNDEF - Success
+-- Performing Test C_WARN_UNDEF_PREFIX
+-- Performing Test C_WARN_UNDEF_PREFIX - Success
+-- Performing Test C_WARN_ERROR_UNGUARDED_AVAILABILITY_NEW
+-- Performing Test C_WARN_ERROR_UNGUARDED_AVAILABILITY_NEW - Success
+-- Performing Test CXX_WARN_ALL
+-- Performing Test CXX_WARN_ALL - Success
+-- Performing Test CXX_WARN_NO_AUTOLOGICAL_COMPARE
+-- Performing Test CXX_WARN_NO_AUTOLOGICAL_COMPARE - Success
+-- Performing Test CXX_WARN_NO_UNKNOWN_PRAGMAS
+-- Performing Test CXX_WARN_NO_UNKNOWN_PRAGMAS - Success
+-- Performing Test CXX_WARN_NO_CHAR_SUBSCRIPTS
+-- Performing Test CXX_WARN_NO_CHAR_SUBSCRIPTS - Success
+-- Performing Test CXX_WARN_NO_OVERLOADED_VIRTUAL
+-- Performing Test CXX_WARN_NO_OVERLOADED_VIRTUAL - Success
+-- Performing Test CXX_WARN_NO_SIGN_COMPARE
+-- Performing Test CXX_WARN_NO_SIGN_COMPARE - Success
+-- Performing Test CXX_WARN_NO_INVALID_OFFSETOF
+-- Performing Test CXX_WARN_NO_INVALID_OFFSETOF - Success
+-- Performing Test CXX_WARN_NO_SUGGEST_OVERRIDE
+-- Performing Test CXX_WARN_NO_SUGGEST_OVERRIDE - Success
+-- Performing Test CXX_WARN_UNDEF
+-- Performing Test CXX_WARN_UNDEF - Success
+-- Performing Test CXX_WARN_UNDEF_PREFIX
+-- Performing Test CXX_WARN_UNDEF_PREFIX - Success
+-- Performing Test CXX_WARN_UNUSED_PARAMETER
+-- Performing Test CXX_WARN_UNUSED_PARAMETER - Success
+-- Performing Test CXX_WARN_MISMATCHED_TAGS
+-- Performing Test CXX_WARN_MISMATCHED_TAGS - Success
+-- Performing Test CXX_WARN_ERROR_UNGUARDED_AVAILABILITY_NEW
+-- Performing Test CXX_WARN_ERROR_UNGUARDED_AVAILABILITY_NEW - Success
+-- Performing Test C_AND_CXX_WARN_NO_UNUSED_PARAMETER
+-- Performing Test C_AND_CXX_WARN_NO_UNUSED_PARAMETER - Success
+-- Performing Test C_AND_CXX_WARN_NO_UNUSED_VARIABLE
+-- Performing Test C_AND_CXX_WARN_NO_UNUSED_VARIABLE - Success
+-- Performing Test C_AND_CXX_WARN_NO_UNUSED_MACROS
+-- Performing Test C_AND_CXX_WARN_NO_UNUSED_MACROS - Success
+-- Performing Test C_AND_CXX_WARN_NO_MISLEADING_INDENTATION
+-- Performing Test C_AND_CXX_WARN_NO_MISLEADING_INDENTATION - Success
+-- Performing Test C_AND_CXX_WARN_NO_MISSING_VARIABLE_DECLARATIONS
+-- Performing Test C_AND_CXX_WARN_NO_MISSING_VARIABLE_DECLARATIONS - Success
+-- Performing Test C_AND_CXX_WARN_NO_INCOMPAT_PTR_DISCARD_QUAL
+-- Performing Test C_AND_CXX_WARN_NO_INCOMPAT_PTR_DISCARD_QUAL - Success
+-- Performing Test C_AND_CXX_WARN_NO_UNUSED_FUNCTION
+-- Performing Test C_AND_CXX_WARN_NO_UNUSED_FUNCTION - Success
+-- Performing Test C_AND_CXX_WARN_NO_INT_TO_VOID_POINTER_CAST
+-- Performing Test C_AND_CXX_WARN_NO_INT_TO_VOID_POINTER_CAST - Success
+-- Performing Test C_AND_CXX_WARN_NO_MISSING_PROTOTYPES
+-- Performing Test C_AND_CXX_WARN_NO_MISSING_PROTOTYPES - Success
+-- Performing Test C_AND_CXX_WARN_NO_DUPLICATE_ENUM
+-- Performing Test C_AND_CXX_WARN_NO_DUPLICATE_ENUM - Success
+-- Performing Test C_AND_CXX_WARN_NO_UNDEF
+-- Performing Test C_AND_CXX_WARN_NO_UNDEF - Success
+-- Performing Test C_AND_CXX_WARN_NO_MISSING_NORETURN
+-- Performing Test C_AND_CXX_WARN_NO_MISSING_NORETURN - Success
+-- Performing Test C_AND_CXX_WARN_NO_UNUSED_BUT_SET_VARIABLE
+-- Performing Test C_AND_CXX_WARN_NO_UNUSED_BUT_SET_VARIABLE - Success
+-- Performing Test C_AND_CXX_WARN_NO_DEPRECATED_DECLARATIONS
+-- Performing Test C_AND_CXX_WARN_NO_DEPRECATED_DECLARATIONS - Success
+-- Performing Test C_AND_CXX_WARN_NO_STRICT_PROTOTYPES
+-- Performing Test C_AND_CXX_WARN_NO_STRICT_PROTOTYPES - Success
+-- Performing Test C_AND_CXX_WARN_NO_BITWISE_INSTEAD_OF_LOGICAL
+-- Performing Test C_AND_CXX_WARN_NO_BITWISE_INSTEAD_OF_LOGICAL - Success
+-- Performing Test C_AND_CXX_WARN_NO_IMPLICIT_CONST_INT_FLOAT_CONVERSION
+-- Performing Test C_AND_CXX_WARN_NO_IMPLICIT_CONST_INT_FLOAT_CONVERSION - Success
+-- Performing Test C_AND_CXX_WARN_NO_SINGLE_BIT_BITFIELD_CONSTANT_CONVERSION
+-- Performing Test C_AND_CXX_WARN_NO_SINGLE_BIT_BITFIELD_CONSTANT_CONVERSION - Success
+-- Performing Test CXX_WARN_NO_NONTRIVIAL_MEMCALL
+-- Performing Test CXX_WARN_NO_NONTRIVIAL_MEMCALL - Success
+-- Performing Test CXX_WARN_NO_UNUSED_PARAMETER
+-- Performing Test CXX_WARN_NO_UNUSED_PARAMETER - Success
+-- Performing Test CXX_WARN_NO_UNUSED_PRIVATE_FIELD
+-- Performing Test CXX_WARN_NO_UNUSED_PRIVATE_FIELD - Success
+-- Performing Test CXX_WARN_NO_CXX11_NARROWING
+-- Performing Test CXX_WARN_NO_CXX11_NARROWING - Success
+-- Performing Test CXX_WARN_NO_NON_VIRTUAL_DTOR
+-- Performing Test CXX_WARN_NO_NON_VIRTUAL_DTOR - Success
+-- Performing Test CXX_WARN_NO_UNUSED_MACROS
+-- Performing Test CXX_WARN_NO_UNUSED_MACROS - Success
+-- Performing Test CXX_WARN_NO_UNUSED_VARIABLE
+-- Performing Test CXX_WARN_NO_UNUSED_VARIABLE - Success
+-- Performing Test CXX_WARN_NO_REORDER
+-- Performing Test CXX_WARN_NO_REORDER - Success
+-- Performing Test CXX_WARN_NO_COMMENT
+-- Performing Test CXX_WARN_NO_COMMENT - Success
+-- Performing Test CXX_WARN_NO_UNUSED_TYPEDEFS
+-- Performing Test CXX_WARN_NO_UNUSED_TYPEDEFS - Success
+-- Performing Test CXX_WARN_NO_UNDEFINED_VAR_TEMPLATE
+-- Performing Test CXX_WARN_NO_UNDEFINED_VAR_TEMPLATE - Success
+-- Performing Test CXX_WARN_NO_INSTANTIATION_AFTER_SPECIALIZATION
+-- Performing Test CXX_WARN_NO_INSTANTIATION_AFTER_SPECIALIZATION - Success
+-- Performing Test CXX_WARN_NO_MISLEADING_INDENTATION
+-- Performing Test CXX_WARN_NO_MISLEADING_INDENTATION - Success
+-- Performing Test CXX_WARN_NO_BITWISE_INSTEAD_OF_LOGICAL
+-- Performing Test CXX_WARN_NO_BITWISE_INSTEAD_OF_LOGICAL - Success
+-- Performing Test CXX_WARN_NO_IMPLICIT_CONST_INT_FLOAT_CONVERSION
+-- Performing Test CXX_WARN_NO_IMPLICIT_CONST_INT_FLOAT_CONVERSION - Success
+-- Performing Test CXX_WARN_NO_UNDEF
+-- Performing Test CXX_WARN_NO_UNDEF - Success
+-- Performing Test CXX_WARN_NO_UNDEF_PREFIX
+-- Performing Test CXX_WARN_NO_UNDEF_PREFIX - Success
+-- Performing Test CXX_WARN_NO_INCONSISTENT_MISSING_OVERRIDE
+-- Performing Test CXX_WARN_NO_INCONSISTENT_MISSING_OVERRIDE - Success
+-- Performing Test C_MACRO_PREFIX_MAP
+-- Performing Test C_MACRO_PREFIX_MAP - Success
+-- Performing Test CXX_MACRO_PREFIX_MAP
+-- Performing Test CXX_MACRO_PREFIX_MAP - Success
+-- Performing Test CXX_HAS_SSE42
+-- Performing Test CXX_HAS_SSE42 - Failed
+-- Performing Test CXX_HAS_AVX2
+-- Performing Test CXX_HAS_AVX2 - Failed
+-- Performing Test CXX_HAS_F16C
+-- Performing Test CXX_HAS_F16C - Failed
+-- Performing Test _has_no_error_unused_macros
+-- Performing Test _has_no_error_unused_macros - Success
+-- Performing Test _has_cxxflag_float_conversion
+-- Performing Test _has_cxxflag_float_conversion - Success
+-- Performing Test _has_cxxflag_double_promotion
+-- Performing Test _has_cxxflag_double_promotion - Success
+-- Tests: Using Python executable: /usr/bin/python
+-- Tests: Disabling render tests, missing oiiotool
+-- C Compiler:   "Clang"
+-- C++ Compiler: "Clang"
+-- 
+Blender Configuration
+=====================
+
+  Build Options:
+  - WITH_ALEMBIC                        OFF
+  - WITH_BULLET                         OFF
+  - WITH_CLANG                          OFF
+  - WITH_CYCLES                         ON
+  - WITH_FFTW3                          OFF
+  - WITH_FREESTYLE                      ON
+  - WITH_GMP                            OFF
+  - WITH_HARU                           OFF
+  - WITH_IK_ITASC                       ON
+  - WITH_IK_SOLVER                      ON
+  - WITH_INPUT_NDOF                     OFF
+  - WITH_INPUT_IME                      OFF
+  - WITH_INTERNATIONAL                  OFF
+  - WITH_MANIFOLD                       OFF
+  - WITH_OPENIMAGEDENOISE               OFF
+  - WITH_OPENSUBDIV                     OFF
+  - WITH_OPENVDB                        OFF
+  - WITH_POTRACE                        OFF
+  - WITH_PUGIXML                        ON
+  - WITH_QUADRIFLOW                     OFF
+  - WITH_TBB                            ON
+  - WITH_USD                            OFF
+  - WITH_MATERIALX                      OFF
+  - WITH_XR_OPENXR                      OFF
+
+  Compiler Options:
+  - WITH_BUILDINFO                      ON
+  - WITH_OPTIMIZED_BUILD_TOOLS          ON
+
+  System Options:
+  - WITH_INSTALL_PORTABLE               ON
+  - WITH_TBB_MALLOC_PROXY               OFF
+  - WITH_MEM_VALGRIND                   OFF
+
+  GHOST Options:
+  - WITH_GHOST_DEBUG                    OFF
+  - WITH_GHOST_SDL                      OFF
+  - WITH_GHOST_X11                      OFF
+  - WITH_GHOST_WAYLAND                  OFF
+
+  Profiling Options:
+  - WITH_TRACY                          OFF
+
+  Image Formats:
+  - WITH_IMAGE_CINEON                   ON
+  - WITH_IMAGE_OPENJPEG                 OFF
+
+  Audio:
+  - WITH_AUDASPACE                      OFF
+  - WITH_RUBBERBAND                     OFF
+  - WITH_CODEC_FFMPEG                   OFF
+  - WITH_CODEC_SNDFILE                  OFF
+  - WITH_COREAUDIO                      OFF
+  - WITH_JACK                           OFF
+  - WITH_JACK_DYNLOAD                   OFF
+  - WITH_OPENAL                         OFF
+  - WITH_PULSEAUDIO                     OFF
+  - WITH_PULSEAUDIO_DYNLOAD             OFF
+  - WITH_SDL_AUDIO                      OFF
+  - WITH_WASAPI                         OFF
+
+  Python:
+  - WITH_PYTHON_INSTALL                 OFF
+  - WITH_PYTHON_MODULE                  OFF
+  - WITH_PYTHON_SAFETY                  OFF
+
+  Modifiers:
+  - WITH_MOD_FLUID                      OFF
+  - WITH_MOD_OCEANSIM                   OFF
+  - WITH_MOD_REMESH                     ON
+
+  Rendering:
+  - WITH_HYDRA                          OFF
+
+  Rendering (Cycles):
+  - WITH_CYCLES_OSL                     OFF
+  - WITH_CYCLES_EMBREE                  OFF
+  - WITH_CYCLES_PATH_GUIDING            OFF
+  - WITH_CYCLES_DEVICE_OPTIX            OFF
+  - WITH_CYCLES_DEVICE_CUDA             OFF
+  - WITH_CYCLES_CUDA_BINARIES           OFF
+  - WITH_CYCLES_DEVICE_ONEAPI           OFF
+  - WITH_CYCLES_ONEAPI_BINARIES         OFF
+  - WITH_CYCLES_DEVICE_HIP              OFF
+  - WITH_CYCLES_HIP_BINARIES            OFF
+  - WITH_CYCLES_DEVICE_HIPRT            OFF
+
+  Tests:
+  - WITH_GTESTS                         OFF
+  - CYCLES_TEST_DEVICES                 CPU
+  - WITH_CYCLES_TEST_OSL                OFF
+  - WITH_GPU_RENDER_TESTS               OFF
+  - WITH_GPU_BACKEND_TESTS              OFF
+  - WITH_GPU_DRAW_TESTS                 OFF
+  - WITH_GPU_COMPOSITOR_TESTS           OFF
+  - WITH_GPU_MESH_PAINT_TESTS           OFF
+  - WITH_UI_TESTS                       OFF
+  - WITH_UI_TESTS_HEADLESS              OFF
+  - WITH_UI_TESTS_VULKAN                ON
+  - WITH_GPU_RENDER_TESTS_VULKAN        OFF
+  - WITH_LINUX_OFFICIAL_RELEASE_TESTS   OFF
+
+  
+-- Configuring done (47.3s)
+-- Generating done (1.1s)
+-- Build files have been written to: /home/runner/work/blender-wasm/blender-wasm/build-blender-gl

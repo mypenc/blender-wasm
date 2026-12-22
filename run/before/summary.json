@@ -1,0 +1,13 @@
+[
+  {
+    "scenario": "chromebook-adreno6xx",
+    "ok": false,
+    "required": true,
+    "gl": "none",
+    "booted": false,
+    "quit": false,
+    "glslError": false,
+    "gpuErrors": 0,
+    "error": "locator.click: Timeout 600000ms exceeded."
+  }
+]

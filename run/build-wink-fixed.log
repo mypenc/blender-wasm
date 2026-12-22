@@ -1,0 +1,400 @@
+Compiler for C supports arguments -Wno-missing-field-initializers: YES (cached)
+Compiler for C supports arguments -Wno-format-truncation: YES (cached)
+Compiler for C supports arguments -Wno-nonnull-compare: NO (cached)
+Compiler for C supports arguments -fno-math-errno: YES (cached)
+Compiler for C supports arguments -fno-trapping-math: YES (cached)
+Compiler for C supports arguments -Qunused-arguments: YES (cached)
+Compiler for C supports arguments -fno-common: YES (cached)
+Compiler for C supports arguments -Wno-unknown-pragmas: YES (cached)
+Compiler for C supports arguments -Wno-microsoft-enum-value: YES (cached)
+Compiler for C supports arguments -Wno-unused-function: YES (cached)
+Compiler for C supports arguments -Werror=format: YES (cached)
+Compiler for C supports arguments -Wformat-security: YES (cached)
+Compiler for C supports arguments -Werror=thread-safety: YES (cached)
+Compiler for C supports arguments -ffunction-sections: YES (cached)
+Compiler for C supports arguments -fdata-sections: YES (cached)
+Compiler for C supports arguments -Wno-unused-variable: YES (cached)
+Compiler for C supports arguments -Wno-unused-but-set-variable: YES (cached)
+Compiler for C supports arguments /wd4189: NO (cached)
+Compiler for C++ supports arguments -Werror=return-type: YES (cached)
+Compiler for C++ supports arguments -Werror=empty-body: YES (cached)
+Compiler for C++ supports arguments -Wmisleading-indentation: YES (cached)
+Compiler for C++ supports arguments -Wno-error=maybe-uninitialized: NO (cached)
+Compiler for C++ supports arguments -Wno-non-virtual-dtor: YES (cached)
+Compiler for C++ supports arguments -Wno-missing-field-initializers: YES (cached)
+Compiler for C++ supports arguments -Wno-format-truncation: YES (cached)
+Compiler for C++ supports arguments -fno-math-errno: YES (cached)
+Compiler for C++ supports arguments -fno-trapping-math: YES (cached)
+Compiler for C++ supports arguments -Qunused-arguments: YES (cached)
+Compiler for C++ supports arguments -flifetime-dse=1: NO (cached)
+Compiler for C++ supports arguments -Wno-unknown-pragmas: YES (cached)
+Compiler for C++ supports arguments -Wno-microsoft-enum-value: YES (cached)
+Compiler for C++ supports arguments -Werror=format: YES (cached)
+Compiler for C++ supports arguments -Wformat-security: YES (cached)
+Compiler for C++ supports arguments -ffunction-sections: YES (cached)
+Compiler for C++ supports arguments -fdata-sections: YES (cached)
+Compiler for C++ supports arguments -Wno-unused-variable: YES (cached)
+Compiler for C++ supports arguments -Wno-unused-but-set-variable: YES (cached)
+Compiler for C++ supports arguments /wd4189: NO (cached)
+Compiler for C supports arguments -Wno-override-init: YES (cached)
+Compiler for C supports arguments -Wno-initializer-overrides: YES (cached)
+Compiler for C supports arguments -Werror=pointer-arith: YES (cached)
+Compiler for C supports arguments -Werror=vla: YES (cached)
+Compiler for C supports arguments -Werror=gnu-empty-initializer: YES (cached)
+Compiler for C supports arguments -Wgnu-pointer-arith: YES (cached)
+Compiler for C++ supports arguments -Werror=pointer-arith: YES (cached)
+Compiler for C++ supports arguments -Werror=vla: YES (cached)
+Compiler for C++ supports arguments -Werror=gnu-empty-initializer: YES (cached)
+Compiler for C++ supports arguments -Wgnu-pointer-arith: YES (cached)
+Compiler for C supports arguments -Werror=date-time: YES (cached)
+Compiler for C supports arguments -Werror=gnu-alignof-expression: YES (cached)
+Compiler for C supports arguments -Werror=ignored-qualifiers: YES (cached)
+Compiler for C supports arguments -Werror=implicit-fallthrough: YES (cached)
+Compiler for C supports arguments -Werror=int-conversion: YES (cached)
+Compiler for C supports arguments -Werror=missing-prototypes: YES (cached)
+Compiler for C supports arguments -Werror=pragma-pack: YES (cached)
+Compiler for C supports arguments -Werror=pragma-pack-suspicious-include: YES (cached)
+Compiler for C supports arguments -Werror=sizeof-array-div: YES (cached)
+Compiler for C supports arguments -Werror=string-plus-int: YES (cached)
+Compiler for C supports arguments -Werror=unreachable-code-loop-increment: YES (cached)
+Compiler for C++ supports arguments -D_LIBCPP_ENABLE_THREAD_SAFETY_ANNOTATIONS: YES (cached)
+Compiler for C++ supports arguments -Werror=date-time: YES (cached)
+Compiler for C++ supports arguments -Werror=gnu-alignof-expression: YES (cached)
+Compiler for C++ supports arguments -Werror=ignored-qualifiers: YES (cached)
+Compiler for C++ supports arguments -Werror=implicit-fallthrough: YES (cached)
+Compiler for C++ supports arguments -Werror=pragma-pack: YES (cached)
+Compiler for C++ supports arguments -Werror=pragma-pack-suspicious-include: YES (cached)
+Compiler for C++ supports arguments -Werror=sizeof-array-div: YES (cached)
+Compiler for C++ supports arguments -Werror=string-plus-int: YES (cached)
+Compiler for C++ supports arguments -Werror=unreachable-code-loop-increment: YES (cached)
+Compiler for C++ supports arguments -Werror=missing-prototypes: YES (cached)
+Checking for function "__builtin_ia32_clflushopt" : NO (cached)
+Checking if "GCC atomic builtins" compiles: YES (cached)
+Checking if "GCC atomic builtins required -latomic" links: YES (cached)
+Checking if "GCC 64bit atomics" with dependency  links: YES (cached)
+Library ws2_32 found: NO
+Header "sys/sysmacros.h" has symbol "major" : YES (cached)
+Header "sys/sysmacros.h" has symbol "minor" : YES (cached)
+Header "sys/sysmacros.h" has symbol "makedev" : YES (cached)
+Header "sys/mkdev.h" has symbol "major" : NO (cached)
+Check usable header "sched.h" : YES (cached)
+Checking for function "sched_getaffinity" : NO (cached)
+Check usable header "sys/sysctl.h" : NO (cached)
+Check usable header "xlocale.h" : YES (cached)
+Check usable header "linux/futex.h" : NO (cached)
+Check usable header "endian.h" : YES (cached)
+Check usable header "dlfcn.h" : YES (cached)
+Check usable header "sys/shm.h" : YES (cached)
+Check usable header "cet.h" : YES (cached)
+Check usable header "pthread_np.h" : NO (cached)
+Check usable header "poll.h" : YES (cached)
+Check usable header "sys/inotify.h" : NO (cached)
+Check usable header "linux/udmabuf.h" : NO (cached)
+Checking for function "strtof" : YES (cached)
+Checking for function "mkostemp" : YES (cached)
+Checking for function "memfd_create" : NO (cached)
+Checking for function "random_r" : NO (cached)
+Checking for function "flock" : YES (cached)
+Checking for function "strtok_r" : YES (cached)
+Checking for function "getrandom" : NO (cached)
+Checking for function "qsort_s" : NO (cached)
+Checking for function "posix_fallocate" : YES (cached)
+Checking for function "secure_getenv" : YES (cached)
+Checking for function "sysconf" : YES (cached)
+Checking if "GNU qsort_r" links: YES (cached)
+Header "time.h" has symbol "struct timespec" : YES (cached)
+Checking for function "thrd_create" : YES (cached)
+Header "errno.h" has symbol "program_invocation_name" : YES (cached)
+Header "math.h" has symbol "issignaling" : NO (cached)
+Checking for function "posix_memalign" : YES (cached)
+Checking whether type "struct dirent" has member "d_type" : YES (cached)
+Checking if "strtod has locale support" links: YES (cached)
+Checking if "Bsymbolic" links: YES (cached)
+Checking if "version-script" links: YES (cached)
+Checking if "dynamic-list" links: NO (cached)
+Compiler for C supports link arguments -Wl,--build-id=sha1: YES (cached)
+Checking for function "dlopen" : YES (cached)
+Checking for function "dladdr" with dependency : YES (cached)
+Checking for function "dl_iterate_phdr" : NO (cached)
+Checking for function "clock_gettime" : YES (cached)
+Dependency zlib for host machine skipped: feature zlib disabled
+Dependency libdisplay-info for host machine skipped: feature display-info disabled
+Dependency libzstd for host machine skipped: feature zstd disabled
+Fetching value of define "__EMSCRIPTEN_PTHREADS__" : 1 (cached)
+Dependency threads for host machine found: YES unknown (cached)
+Checking for function "pthread_setaffinity_np" with dependency threads: NO (cached)
+Dependency expat for host machine skipped: feature expat disabled
+Library m found: YES
+WARNING: Found pkg-config '/usr/bin/false' but it failed when ran
+Found pkg-config: NO
+Found CMake: NO
+Run-time dependency libudev found: NO  (tried pkg-config and cmake)
+Dependency llvm(modules: bitwriter, engine, mcdisassembler, mcjit, core, executionengine, scalaropts, transformutils, instcombine) for host machine skipped: feature llvm disabled
+Dependency SPIRV-Tools for host machine skipped: feature spirv-tools disabled
+Run-time dependency lua54 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua5.4 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua-5.4 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua53 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua5.3 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua-5.3 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua found: NO  (tried pkg-config and cmake)
+Run-time dependency libelf found: NO  (tried pkg-config and cmake)
+Library elf found: NO
+Dependency valgrind for host machine skipped: feature valgrind disabled
+Program bison found: YES (/usr/bin/bison)
+Program bison found: YES 3.8.2 (/usr/bin/bison) 3.8.2
+Program flex found: YES (/usr/bin/flex)
+Program ln found: YES (/usr/bin/ln)
+Dependency libunwind for host machine skipped: feature libunwind disabled
+Library sensors skipped: feature lmsensors disabled
+Program nm found: YES (/usr/bin/nm)
+Program symbols-check.py found: YES (/home/runner/work/blender-wasm/blender-wasm/deps/wink-cache/venv-py3.12/bin/python /home/runner/work/blender-wasm/blender-wasm/deps/src/mesa-wink/bin/symbols-check.py)
+Program install_megadrivers.py found: YES (/home/runner/work/blender-wasm/blender-wasm/deps/wink-cache/venv-py3.12/bin/python /home/runner/work/blender-wasm/blender-wasm/deps/src/mesa-wink/bin/install_megadrivers.py)
+Compiler for C supports arguments -Wno-error: YES (cached)
+Program decode.py found: YES (/home/runner/work/blender-wasm/blender-wasm/deps/src/mesa-wink/src/compiler/isaspec/decode.py)
+Program encode.py found: YES (/home/runner/work/blender-wasm/blender-wasm/deps/src/mesa-wink/src/compiler/isaspec/encode.py)
+Library tint found: YES
+Program sphinx-build skipped: feature html-docs disabled
+Build targets in project: 130
+
+mesa 26.3.0-devel
+
+  Directories
+    prefix           : /usr/local
+    libdir           : lib
+    includedir       : include
+
+  Common C and C++ arguments
+    c_cpp_args       :
+
+  OpenGL
+    OpenGL           : YES
+    ES1              : NO
+    ES2              : YES
+    GLVND            : NO
+
+  DRI
+    Platform         : none
+    Driver dir       : /usr/local/lib/dri
+
+  GLX
+    Enabled          : NO
+    Provider         : None
+
+  EGL
+    Enabled          : NO
+
+  GBM
+    Enabled          : NO
+
+  Vulkan
+    Drivers          : wink
+    Platforms        :
+    ICD dir          : share/vulkan/icd.d
+    Intel Ray tracing: NO
+
+  Video
+    Codecs           : NO
+    APIs             : vulkan
+    Encoding         : NO
+
+  LLVM
+    Required         : disabled
+
+  Gallium
+    Enabled          : YES
+    Drivers          : Cleaning... 0 files.
+gex_wgpu
+    Platforms        :
+    Frontends        : mesa
+    HUD lm-sensors   : NO
+    GFX/Compute      : YES
+
+  Perfetto
+    Enabled          : NO
+
+  Teflon (TensorFlow Lite delegate)
+    Enabled          : NO
+
+  User defined options
+    Cross files      : /home/runner/work/blender-wasm/blender-wasm/deps/src/mesa-wink/build/wink/mt.cross.ini
+    b_lto            : false
+    b_ndebug         : true
+    b_staticpic      : false
+    build-tests      : false
+    buildtype        : release
+    display-info     : disabled
+    egl              : disabled
+    expat            : disabled
+    gallium-drivers  : gex_wgpu
+    gallium-rusticl  : false
+    gallium-va       : disabled
+    gbm              : disabled
+    gex-emdawn-dir   : /home/runner/work/blender-wasm/blender-wasm/deps/wink-cache/emdawnwebgpu/v20250822.104650-p3c1c480ea485/emdawnwebgpu_pkg
+    gex-tint-dir     : /home/runner/work/blender-wasm/blender-wasm/deps/wink-cache/tint/mt-em3.1.56-2e083a43b218
+    gex-wasm-threads : enabled
+    gles1            : disabled
+    gles2            : enabled
+    glvnd            : disabled
+    glx              : disabled
+    html-docs        : disabled
+    libunwind        : disabled
+    llvm             : disabled
+    lmsensors        : disabled
+    opengl           : true
+    perfetto         : false
+    platforms        : []
+    shader-cache     : disabled
+    spirv-tools      : disabled
+    teflon           : false
+    tools            : []
+    valgrind         : disabled
+    video-codecs     : []
+    vulkan-beta      : true
+    vulkan-drivers   : wink
+    wink             : enabled
+    xmlconfig        : disabled
+    zlib             : disabled
+    zstd             : disabled
+
+Found ninja-1.13.2 at /usr/local/bin/ninja
+[1/11] Generating src/git_sha1.h with a custom command
+[2/5] Compiling C object src/gallium/drivers/gex_wgpu/libgex_wgpu.a.p/gex_wgpu_screen.c.o
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:33331:10: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 33331 |          GEX_CAPTURE_LIMIT("the index buffer could not be read");
+       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:33253:22: note: expanded from macro 'GEX_CAPTURE_LIMIT'
+ 33253 |          if (said[i] == (why)) told = true;                                   \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:33493:10: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 33493 |          GEX_CAPTURE_LIMIT("a stream output target has no buffer bound");
+       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:33253:22: note: expanded from macro 'GEX_CAPTURE_LIMIT'
+ 33253 |          if (said[i] == (why)) told = true;                                   \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:33567:10: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 33567 |          GEX_CAPTURE_LIMIT("a vertex buffer the capture reads is unbound");
+       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:33253:22: note: expanded from macro 'GEX_CAPTURE_LIMIT'
+ 33253 |          if (said[i] == (why)) told = true;                                   \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:33956:10: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 33956 |          GEX_CAPTURE_LIMIT("more storage buffers than the device takes for "
+       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 33957 |                            "one compute stage");
+       |                            ~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:33253:22: note: expanded from macro 'GEX_CAPTURE_LIMIT'
+ 33253 |          if (said[i] == (why)) told = true;                                   \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35880:7: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 35880 |       GEX_LINE_DECLINE("topology");
+       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35861:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35861 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35885:7: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 35885 |       GEX_LINE_DECLINE("too many segments");
+       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35861:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35861 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35918:7: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 35918 |       GEX_LINE_DECLINE("no quad shader for this varying layout");
+       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35861:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35861 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35929:13: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 35929 |             GEX_LINE_DECLINE("per-instance attributes");
+       |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35861:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35861 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35956:10: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 35956 |          GEX_LINE_DECLINE("primitive restart");
+       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35861:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35861 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35959:10: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 35959 |          GEX_LINE_DECLINE("index width");
+       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35861:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35861 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35969:10: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 35969 |          GEX_LINE_DECLINE("the index buffer could not be read");
+       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35861:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35861 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35974:10: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 35974 |          GEX_LINE_DECLINE("the slot table could not be allocated");
+       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35861:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35861 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35998:10: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 35998 |          GEX_LINE_DECLINE("the slot table could not be uploaded");
+       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35861:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35861 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:36006:7: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 36006 |       GEX_LINE_DECLINE("the vertex shader samples a texture");
+       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35861:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35861 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:36011:7: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 36011 |       GEX_LINE_DECLINE("the vertex shader has no compute variant");
+       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35861:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35861 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:36016:7: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 36016 |       GEX_LINE_DECLINE("the capture buffer could not be allocated");
+       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35861:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35861 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:36033:10: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 36033 |          GEX_LINE_DECLINE("a vertex buffer the capture reads is unbound");
+       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35861:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35861 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:36069:7: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 36069 |       GEX_LINE_DECLINE("the capture pass did not run");
+       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35861:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35861 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:36097:7: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 36097 |       GEX_LINE_DECLINE("empty viewport");
+       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35861:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35861 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:36178:7: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 36178 |       GEX_LINE_DECLINE("the corner buffer could not be uploaded");
+       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35861:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35861 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:36200:7: warning: result of comparison against a string literal is unspecified (use an explicit string comparison function instead) [-Wstring-compare]
+ 36200 |       GEX_LINE_DECLINE("the stipple prefix pass did not run");
+       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../../src/gallium/drivers/gex_wgpu/gex_wgpu_screen.c:35861:22: note: expanded from macro 'GEX_LINE_DECLINE'
+ 35861 |          if (said[i] == (why)) told = true;                                    \
+       |                      ^  ~~~~~
+21 warnings generated.
+[3/5] Linking static target src/gallium/drivers/gex_wgpu/libgex_wgpu.a
+[4/5] Linking target src/gallium/targets/wink-wasm/wink.o
+em++: warning: PTHREAD_POOL_SIZE is only valid when generating JavaScript output [-Wunused-command-line-argument]
+warning: C11 threads defined by Mesa (libc has these names too): call_once cnd_broadcast cnd_destroy cnd_init cnd_signal cnd_timedwait cnd_wait mtx_destroy mtx_init mtx_lock mtx_timedlock mtx_trylock mtx_unlock thrd_create thrd_current thrd_detach thrd_equal thrd_exit thrd_join thrd_sleep thrd_yield tss_create tss_delete tss_get tss_set
+note: JS exception/setjmp shims referenced (JS-mode EH build): emscripten_longjmp invoke_i invoke_ii invoke_iii invoke_iiii invoke_iiiii invoke_iiiiii invoke_iiiiiii invoke_iiiiiiii invoke_jii invoke_vi invoke_vii invoke_viii invoke_viiii invoke_viiiii
+symbols ok: 15884 defined, 2676 undefined, 2480 external
+[package/mt] packaged /home/runner/work/blender-wasm/blender-wasm/deps/src/mesa-wink/build/wink/out/mt
+[wink] done: /home/runner/work/blender-wasm/blender-wasm/deps/src/mesa-wink/build/wink/out
+>> [build_wink] installed wink into /home/runner/work/blender-wasm/blender-wasm/wasm-sysroot/wink
