@@ -133,6 +133,9 @@ if [ "$BLENDER_GPU" = gl ]; then
   # (scripts/build_wink.sh.) The build tree's CMAKE_EXE_LINKER_FLAGS are empty,
   # so the extra system ports / libs the WebGPU tree carried there come here.
   WINK="$ROOT/wasm-sysroot/wink"
+  # No build step produces this object, so compile it here.
+  em++ -O2 -pthread -fexceptions -c "$ROOT/cmake/stubs/extra_stubs.cc" \
+    -o "$ROOT/cmake/stubs/extra_stubs.o"
   GPU_FLAGS="$WINK/lib/libwink.a $WINK/lib/libwink_webgpu.a $WINK/lib/libwink_tint.a \
     $(python3 -c 'import json,sys; m=json.load(open(sys.argv[1])); print(" ".join("--js-library "+sys.argv[2]+"/"+j for j in m["link"]["js_libraries"]))' "$WINK/manifest.json" "$WINK") \
     -sWASM_BIGINT=1 \
