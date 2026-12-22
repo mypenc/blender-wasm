@@ -1,0 +1,13 @@
+[
+  {
+    "scenario": "chromebook-n4500",
+    "ok": false,
+    "required": true,
+    "gl": "3.2",
+    "booted": false,
+    "quit": true,
+    "glslError": true,
+    "gpuErrors": 0,
+    "error": ""
+  }
+]
